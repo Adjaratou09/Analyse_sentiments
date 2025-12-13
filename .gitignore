@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Data lourdes (optionnel)
+*.csv
+*.xlsx

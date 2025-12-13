@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "texte": "Le repas était délicieux, service impeccable !",
+    "sentiment": "neutre",
+    "emoji": "😐"
+  },
+  {
+    "id": 2,
+    "texte": "Trop cher pour la qualité proposée.",
+    "sentiment": "negatif",
+    "emoji": "😡"
+  },
+  {
+    "id": 3,
+    "texte": "Ambiance sympa mais les plats manquaient de saveur.",
+    "sentiment": "neutre",
+    "emoji": "😐"
+  },
+  {
+    "id": 4,
+    "texte": "Je recommande vivement, surtout les desserts !",
+    "sentiment": "negatif",
+    "emoji": "😡"
+  },
+  {
+    "id": 5,
+    "texte": "Serveur désagréable et attente interminable.",
+    "sentiment": "neutre",
+    "emoji": "😐"
+  },
+  {
+    "id": 6,
+    "texte": "Correct sans plus, rien d’exceptionnel.",
+    "sentiment": "negatif",
+    "emoji": "😡"
+  },
+  {
+    "id": 7,
+    "texte": "Un service tellement rapide que j’ai eu le temps de relire tout le menu trois fois.",
+    "sentiment": "neutre",
+    "emoji": "😐"
+  },
+  {
+    "id": 8,
+    "texte": "Les plats étaient tièdes, mais au moins ça allait avec l’ambiance glaciale.",
+    "sentiment": "negatif",
+    "emoji": "😡"
+  },
+  {
+    "id": 9,
+    "texte": "Une expérience inoubliable… mais pas pour les bonnes raisons.",
+    "sentiment": "positif",
+    "emoji": "😄"
+  },
+  {
+    "id": 10,
+    "texte": "On nous promettait un festin, on a surtout eu la faim au ventre.",
+    "sentiment": "neutre",
+    "emoji": "😐"
+  },
+  {
+    "id": 11,
+    "texte": "Cuisine correcte, mais rien qui casse trois pattes à un canard.",
+    "sentiment": "negatif",
+    "emoji": "😡"
+  }
+]
